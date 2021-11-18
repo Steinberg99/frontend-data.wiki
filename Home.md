@@ -7,8 +7,6 @@ Welkom bij mijn wiki voor het vak Frontend Data! In deze wiki is onder andere mi
 - [Dag 1 (25-10)](https://github.com/Steinberg99/frontend-data/wiki/Dag-1)
 - [Dag 2 (26-10)](https://github.com/Steinberg99/frontend-data/wiki/Dag-2)
 - [Dag 3 (27-10)](https://github.com/Steinberg99/frontend-data/wiki/Dag-3)
-- [Dag 4 (28-10)](https://github.com/Steinberg99/frontend-data/wiki/Dag-4)
-- [Dag 5 (29-10)](https://github.com/Steinberg99/frontend-data/wiki/Dag-5)
 
 ## Week 2
 
@@ -20,12 +18,3 @@ Welkom bij mijn wiki voor het vak Frontend Data! In deze wiki is onder andere mi
 ## 📋 Mijn concept
 
 - [Concept](https://github.com/Steinberg99/frontend-data/wiki/Concept)
-
-## 👩‍🔬 Research
-
-- [Enter, update en exit](https://github.com/Steinberg99/frontend-data/wiki/Research)
-
-## 🧑‍💻 Mijn code
-
-- [Tekenen van de kaart](https://github.com/Steinberg99/frontend-data/wiki/Kaart)
-- [Tekenen van de grafiek](https://github.com/Steinberg99/frontend-data/wiki/Grafiek)

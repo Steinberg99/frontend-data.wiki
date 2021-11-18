@@ -1,6 +1,8 @@
 ## Mijn concept
 
-Voor deze opdracht wilde ik graag de problematiek rondom overgewicht in Nederland in kaart brengen. Ik wilde graag een visualisatie maken die deze negatieve trend per provincie en Nederland als geheel weergeeft. Hiervoor heb ik mijn visualisatie in twee delen opgesplitst.
+Voor deze opdracht wilde ik graag de problematiek rondom overgewicht in Nederland in kaart brengen. Ik wilde graag een visualisatie maken die deze negatieve trend per provincie en Nederland als geheel weergeeft. Hiervoor heb ik mijn visualisatie in twee delen opgesplitst. Ik heb de volgende vraag gebruikt als de basis van mijn visualisatie.
+
+- Hoe heeft de problematiek rondom overgewicht in Nederland zich in laatste jaren ontwikkeld?
 
 ![homescreen](./images/home.png)
 
