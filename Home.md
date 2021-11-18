@@ -18,3 +18,8 @@ Welkom bij mijn wiki voor het vak Frontend Data! In deze wiki is onder andere mi
 ## 📋 Mijn concept
 
 - [Concept](https://github.com/Steinberg99/frontend-data/wiki/Concept)
+
+## 🧑‍💻 Mijn code
+
+- [Tekenen van de kaart](https://github.com/Steinberg99/frontend-data/wiki/Kaart)
+- [Tekenen van de grafiek](https://github.com/Steinberg99/frontend-data/wiki/Grafiek)
