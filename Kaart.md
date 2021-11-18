@@ -23,4 +23,4 @@ Om een kaart van Nederland te tekenen heb je dus een geoJSON bestand nodig met c
 
 Het is mogelijk om in d3js met gebruik van geoJSON data een kaart te tekenen. Hiervoor heeft d3js een aantal methodes geïmplementeerd. Met de `d3.geoMercator()` functie wordt er een projectie gemaakt die de coördinaten (punten op een bol) veranderd in een platte punten (x en y posities op een platte plaat). Dit is nodig om de geoJSON data te transformeren naar een vorm die gebruikt kan worden voor het tekenen van een kaart in de browser. Een scherm is immers plat.
 
-Met deze nieuwe informatie kan vervolgens met de `geoPath()` methode een functie gemaakt worden die SVG elementen kan aanmaken.
+Met deze nieuwe informatie kan vervolgens met de `geoPath()` methode een functie gemaakt worden die SVG elementen kan aanmaken. Deze elementen kunnen vervolgens gestyled worden gebaseerd op bepaalde data om een datavisualisatie te maken.

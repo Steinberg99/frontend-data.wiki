@@ -17,3 +17,5 @@ In de kaart van mijn visualisatie is te zien hoe het overgewicht per provincie i
 Om de trend voor Nederland als geheel weer te geven heb ik er voor gekozen om een histogram te implementeren. Deze grafiek is wederom middels een set radio buttons interactief. De gebruiker kan de trend van de afgelopen 11 en 21 jaar bekijken.
 
 ![grafiek](./images/grafiek.png)
+
+Meer informatie over mijn research naar de implementatie van kaarten in d3js kan je [hier](https://github.com/Steinberg99/frontend-data/wiki/Kaart) lezen.

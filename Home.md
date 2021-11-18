@@ -19,6 +19,6 @@ Welkom bij mijn wiki voor het vak Frontend Data! In deze wiki is onder andere mi
 
 - [Concept](https://github.com/Steinberg99/frontend-data/wiki/Concept)
 
-### Research
+### 👩‍🔬 Research
 
 - [Tekenen van een kaart](https://github.com/Steinberg99/frontend-data/wiki/Kaart)
